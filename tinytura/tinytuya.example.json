@@ -1,0 +1,6 @@
+{
+  "apiKey": "YOUR_TUYA_API_KEY",
+  "apiSecret": "YOUR_TUYA_API_SECRET",
+  "apiRegion": "us",
+  "apiDeviceID": "YOUR_TUYA_DEVICE_ID"
+}
